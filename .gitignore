@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.local
+.venv
+env/
+venv/
+ENV/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Large temporary files and logs
+*.log
+
+# Model weights / large binaries (downloaded automatically by frameworks)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+*.keras
+*.pb
+yolov8*.pt
+
+# Ultralytics / YOLO runtime outputs
+runs/
+
+# Project upload folders
+**/static/uploads/*
+
+# Wandb local logs
+wandb/
+
+# Datasets (should be downloaded separately, not committed)
+**/dataset/
+**/datasets/
